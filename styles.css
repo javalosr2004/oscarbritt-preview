@@ -299,3 +299,8 @@ section { padding: clamp(64px, 8vw, 112px) var(--gut); }
   *, *::before, *::after { transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* Concept preview only: label the page and explain the disabled form */
+.concept-banner { position: sticky; top: 0; z-index: 50; margin: 0; padding: 8px 16px; background: var(--ink); color: var(--paper); font-size: 14px; text-align: center; }
+.ribbon-btn:disabled { opacity: .5; cursor: not-allowed; }
+.concept-note { color: var(--muted); font-size: 14px; }
